@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 source 'https://rubygems.org'
 
-ruby '3.3.6'
+ruby '3.3.14'
 
 git_source(:github) do |repo_name|
   repo_name = "#{repo_name}/#{repo_name}" unless repo_name.include?("/")
@@ -15,6 +15,7 @@ gem 'sass-rails'
 gem 'uglifier'
 
 gem 'blacklight', '7.24.0'
+gem 'stringio', '3.1.1'
 # pinned to not move to version 8, which breaks our custom javascript
 gem 'blacklight_range_limit', '7.8.0'
 
